@@ -33,11 +33,12 @@ know which profile is yours, ask the team that runs CoBE at your institution.
 | Windows PC (x64) | `-windows-x64-setup.exe` |
 | Mac with Apple silicon | `-macos-arm64.dmg` |
 | Mac with an Intel processor | `-macos-x64.dmg` |
+| Linux PC (x64) | `-linux-x64.AppImage` |
 
 Files ending in `-feed.zip` hold the update packages an update server offers
-to installed copies. You do not need them to install the app.
-
-There is no Linux build.
+to installed copies. You do not need them to install the app. The file ending
+in `-linux-x64.zip` holds the Linux app unpacked, for a computer where the
+AppImage does not start.
 
 ### Install
 
@@ -45,12 +46,20 @@ There is no Linux build.
   Windows user, adds shortcuts to the desktop and the Start menu, and opens
   the app. It does not ask for administrator rights.
 - **macOS:** open the `.dmg` file and drag CoBE Exam into Applications.
+- **Linux:** the `.AppImage` file is the app and needs no installing. Make it
+  executable (`chmod +x <file>` in a terminal, or the file's properties in a
+  file manager), then run it. It needs FUSE, which most desktop distributions
+  include. If it reports that FUSE is missing, run it with
+  `--appimage-extract-and-run`, or unpack the `-linux-x64.zip` file and run
+  `cobe-exam` from it. Ubuntu 24.04 and later do not start the app until an
+  administrator allows unprivileged user namespaces, which its sandbox needs.
 
 The notes of each release say whether its builds are signed, and what Windows
 or macOS shows when you open a build that is not.
 
-To update, install the newer release the same way. It replaces the installed
-copy.
+To update, install the newer release the same way. On Windows and macOS it
+replaces the installed copy; on Linux, use the newer file in place of the old
+one.
 
 ### Check a download
 
