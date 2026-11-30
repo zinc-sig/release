@@ -35,6 +35,7 @@ know which profile is yours, ask the team that runs CoBE at your institution.
 | Mac with an Intel processor | `-macos-x64.dmg` |
 | Linux PC (x64) | `-linux-x64.AppImage` |
 
+An institution's set has files only for the kinds of computer it supports.
 Files ending in `-feed.zip` hold the update packages an update server offers
 to installed copies. You do not need them to install the app. The file ending
 in `-linux-x64.zip` holds the Linux app unpacked, for a computer where the
