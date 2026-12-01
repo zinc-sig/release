@@ -70,7 +70,8 @@ compare it with the line for that file name:
 
 - on macOS, run `shasum -a 256 <file>` in Terminal;
 - on Windows, run `Get-FileHash <file>` in PowerShell, which computes SHA-256
-  unless told otherwise.
+  unless told otherwise;
+- on Linux, run `sha256sum <file>` in a terminal.
 
 ## Server releases
 
